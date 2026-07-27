@@ -1,0 +1,196 @@
+body{
+    background-color:#f0d599;
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.header{
+    width:100%;
+    height:130px;
+    border-bottom:1px solid gray;
+}
+
+.logo{
+    width:35%;
+    float:left;
+    text-align:center;
+    padding-top:15px;
+}
+
+.menu{
+    width:60%;
+    float:right;
+    text-align:center;
+    padding-top:55px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#5b2ca0;
+    font-size:22px;
+    margin:20px;
+}
+
+.menu a:hover{
+    color:brown;
+}
+.hero{
+    clear:both;
+    text-align:center;
+    padding-top:50px;
+}
+.hero h1{
+    color:#a65d1f;
+    font-size:55px;
+}
+
+.hero p{
+    font-size:25px;
+    line-height:40px;
+}
+
+.hero a{
+    font-size:24px;
+    color:#5b2ca0;
+    text-decoration:none;
+}
+
+.hero a:hover{
+    color:brown;
+}
+
+table{
+    border-collapse:collapse;
+}
+
+td{
+    border:1px solid lightgray;
+    padding:20px;
+}
+#about{
+    width:100%;
+}
+
+#about h1{
+    color:#a65d1f;
+    text-align:center;
+}
+
+#about p{
+    font-size:22px;
+    text-align:center;
+    line-height:35px;
+}
+
+
+#projects{
+    width:100%;
+}
+
+#projects h1{
+    text-align:center;
+    color:#a65d1f;
+    font-size:55px;
+}
+
+#projects p{
+    text-align:center;
+    font-size:22px;
+}
+
+#projects td{
+    text-align:center;
+    width:30%;
+}
+
+#projects img{
+    width:70px;
+    height:70px;
+}
+
+#projects a{
+    text-decoration:none;
+    color:#5b2ca0;
+    font-size:22px;
+}
+
+#projects a:hover{
+    color:brown;
+}
+.title{
+    background-color: yellow;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+center h1{
+    color:#a65d1f;
+    font-size:50px;
+}
+
+center p{
+    font-size:24px;
+}
+
+center a{
+    text-decoration:none;
+    font-size:24px;
+    color:#5b2ca0;
+}
+
+center a:hover{
+    color:brown;
+}
+
+#website{
+    text-align:center;
+}
+
+#website h1{
+    color:#a65d1f;
+    font-size:50px;
+}
+
+#website h2{
+    color:#a65d1f;
+}
+
+#location{
+    text-align:center;
+}
+
+#location h1{
+    color:#a65d1f;
+    font-size:50px;
+}
+
+iframe{
+    border:2px solid gray;
+}
+
+footer{
+    text-align:center;
+}
+
+hr{
+    width:80%;
+    margin-top:30px;
+    margin-bottom:30px;
+}
+
+td:hover{
+    box-shadow:0px 0px 10px gray;
+}
+
+img{
+    margin-top:10px;
+}
+
+h2{
+    font-weight:bold;
+}
+
+h3{
+    font-weight:normal;
+}
